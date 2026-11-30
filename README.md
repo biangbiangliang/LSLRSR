@@ -1,2 +1,2 @@
 # LSLRSR
-The code for "Hyperspectral Anomaly Detection via Low-Rank and Sparse Representation with Local Contrast and Saliency Guidance" will be made publicly available upon acceptance of the paper.
+The code for "Anomaly-Guided Low-Rank and Sparse Representation for Hyperspectral Anomaly Detection" will be made publicly available upon acceptance of the paper.
